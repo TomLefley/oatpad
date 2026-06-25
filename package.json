@@ -19,29 +19,29 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.1.2",
-    "@tauri-apps/cli": "^2.11.1",
-    "@testing-library/svelte": "^5.3.1",
+    "@tauri-apps/cli": "^2.11.3",
+    "@testing-library/svelte": "^5.4.2",
     "@tsconfig/svelte": "^5.0.4",
     "@types/dompurify": "^3.2.0",
     "@types/turndown": "^5.0.6",
     "jsdom": "^29.1.1",
-    "svelte": "^5.55.7",
-    "svelte-check": "^4.4.8",
+    "svelte": "^5.56.4",
+    "svelte-check": "^4.7.1",
     "typescript": "^6.0.3",
-    "vite": "^8.0.13",
-    "vitest": "^4.1.6"
+    "vite": "^8.1.0",
+    "vitest": "^4.1.9"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.2.8",
     "@fontsource/poppins": "^5.2.7",
-    "@lucide/svelte": "^1.16.0",
-    "@tauri-apps/api": "^2.11.0",
+    "@lucide/svelte": "^1.21.0",
+    "@tauri-apps/api": "^2.11.1",
     "@tauri-apps/plugin-deep-link": "^2.4.9",
     "@tauri-apps/plugin-dialog": "^2.7.1",
     "@tauri-apps/plugin-fs": "^2.5.1",
     "@tauri-apps/plugin-process": "^2.3.1",
     "@tauri-apps/plugin-updater": "^2.10.1",
-    "dompurify": "^3.4.3",
+    "dompurify": "^3.4.11",
     "quill": "^2.0.2",
     "turndown": "^7.2.0"
   }
